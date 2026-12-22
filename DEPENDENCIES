@@ -32,47 +32,41 @@ maven/mavencentral/com.azure.resourcemanager/azure-resourcemanager-sql/2.50.0, M
 maven/mavencentral/com.azure.resourcemanager/azure-resourcemanager-storage/2.50.0, MIT, approved, clearlydefined
 maven/mavencentral/com.azure.resourcemanager/azure-resourcemanager-trafficmanager/2.50.0, MIT, approved, clearlydefined
 maven/mavencentral/com.azure.resourcemanager/azure-resourcemanager/2.50.0, MIT, approved, clearlydefined
-maven/mavencentral/com.azure/azure-core-http-netty/1.16.4, MIT, approved, clearlydefined
-maven/mavencentral/com.azure/azure-core-http-netty/1.16.5, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-core-http-netty/1.16.4, MIT AND Apache-2.0, approved, #29562
+maven/mavencentral/com.azure/azure-core-http-netty/1.16.5, MIT AND Apache-2.0, approved, #29562
 maven/mavencentral/com.azure/azure-core-management/1.17.0, MIT, approved, #20595
 maven/mavencentral/com.azure/azure-core/1.55.3, MIT, approved, clearlydefined
-maven/mavencentral/com.azure/azure-core/1.58.0, MIT, approved, clearlydefined
-maven/mavencentral/com.azure/azure-core/1.58.1, , restricted, clearlydefined
-maven/mavencentral/com.azure/azure-identity/1.18.4, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-core/1.58.0, MIT AND Apache-2.0, approved, #29567
+maven/mavencentral/com.azure/azure-core/1.58.1, MIT AND Apache-2.0, approved, #29567
+maven/mavencentral/com.azure/azure-identity/1.18.4, MIT, approved, #29561
 maven/mavencentral/com.azure/azure-json/1.4.0, MIT, approved, clearlydefined
 maven/mavencentral/com.azure/azure-json/1.5.0, MIT AND Apache-2.0, approved, #26444
 maven/mavencentral/com.azure/azure-json/1.5.1, MIT AND Apache-2.0, approved, #26444
 maven/mavencentral/com.azure/azure-messaging-eventgrid/4.31.6, MIT, approved, #29120
 maven/mavencentral/com.azure/azure-security-keyvault-keys/4.9.4, MIT, approved, #16934
-maven/mavencentral/com.azure/azure-security-keyvault-secrets/4.11.0, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-security-keyvault-secrets/4.11.0, MIT, approved, #29564
 maven/mavencentral/com.azure/azure-security-keyvault-secrets/4.9.4, MIT, approved, #16850
-maven/mavencentral/com.azure/azure-storage-blob/12.35.0, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-storage-blob/12.35.0, MIT, approved, #29565
 maven/mavencentral/com.azure/azure-storage-common/12.29.0, MIT, approved, #20440
-maven/mavencentral/com.azure/azure-storage-common/12.34.0, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-storage-common/12.34.0, MIT, approved, #29563
 maven/mavencentral/com.azure/azure-storage-file-share/12.26.0, MIT, approved, #20577
-maven/mavencentral/com.azure/azure-storage-internal-avro/12.20.0, , restricted, clearlydefined
+maven/mavencentral/com.azure/azure-storage-internal-avro/12.20.0, MIT, approved, #29566
 maven/mavencentral/com.azure/azure-xml/1.2.0, Apache-2.0, approved, #26447
 maven/mavencentral/com.azure/azure-xml/1.2.1, Apache-2.0, approved, #26447
-maven/mavencentral/com.ethlo.time/itu/1.14.0, Apache-2.0, approved, #19505
+maven/mavencentral/com.ethlo.time/itu/1.17.0, Apache-2.0, approved, #32305
 maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.10.3, Apache-2.0, approved, CQ21280
 maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.18.6, Apache-2.0, approved, #16364
 maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.18.7, Apache-2.0, approved, #16364
 maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.20, Apache-2.0, approved, #23056
-maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.22, Apache-2.0, approved, #28540
+maven/mavencentral/com.fasterxml.jackson.core/jackson-annotations/2.23, Apache-2.0, approved, #33001
 maven/mavencentral/com.fasterxml.jackson.core/jackson-core/2.18.6, Apache-2.0 AND MIT, approved, #16371
 maven/mavencentral/com.fasterxml.jackson.core/jackson-core/2.18.7, Apache-2.0 AND MIT, approved, #16371
-maven/mavencentral/com.fasterxml.jackson.core/jackson-core/2.22.0, MIT AND BSD-2-Clause AND BSL-1.0 AND Apache-2.0, approved, #28625
-maven/mavencentral/com.fasterxml.jackson.core/jackson-databind/2.18.3, Apache-2.0, approved, #16372
 maven/mavencentral/com.fasterxml.jackson.core/jackson-databind/2.18.6, Apache-2.0, approved, #16372
 maven/mavencentral/com.fasterxml.jackson.core/jackson-databind/2.18.7, Apache-2.0, approved, #16372
-maven/mavencentral/com.fasterxml.jackson.core/jackson-databind/2.22.0, Apache-2.0, approved, #28621
-maven/mavencentral/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.18.3, Apache-2.0, approved, #16370
-maven/mavencentral/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.22.0, Apache-2.0, approved, #28622
-maven/mavencentral/com.fasterxml.jackson.datatype/jackson-datatype-jakarta-jsonp/2.22.0, Apache-2.0, approved, #29009
 maven/mavencentral/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.18.6, Apache-2.0, approved, #16625
 maven/mavencentral/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.18.7, Apache-2.0, approved, #16625
-maven/mavencentral/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.22.0, Apache-2.0, approved, #29010
-maven/mavencentral/com.fasterxml.jackson/jackson-bom/2.22.0, Apache-2.0, approved, #28982
+maven/mavencentral/com.fasterxml.jackson/jackson-bom/2.18.6, Apache-2.0, approved, #16628
+maven/mavencentral/com.fasterxml.jackson/jackson-bom/2.18.7, Apache-2.0, approved, #16628
 maven/mavencentral/com.github.docker-java/docker-java-api/3.4.2, Apache-2.0, approved, #20872
 maven/mavencentral/com.github.docker-java/docker-java-api/3.7.1, Apache-2.0, approved, #26612
 maven/mavencentral/com.github.docker-java/docker-java-transport-zerodep/3.4.2, Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause), approved, #15745
@@ -81,25 +75,26 @@ maven/mavencentral/com.github.docker-java/docker-java-transport/3.4.2, Apache-2.
 maven/mavencentral/com.github.docker-java/docker-java-transport/3.7.1, Apache-2.0, approved, #26615
 maven/mavencentral/com.google.code.findbugs/jsr305/3.0.2, Apache-2.0 and CC-BY-2.5, approved, #15220
 maven/mavencentral/com.google.code.gson/gson/2.13.2, Apache-2.0, approved, #20656
-maven/mavencentral/com.google.crypto.tink/tink/1.21.0, Apache-2.0, approved, #29003
+maven/mavencentral/com.google.crypto.tink/tink/1.24.0, Apache-2.0, approved, #32571
 maven/mavencentral/com.google.errorprone/error_prone_annotations/2.41.0, Apache-2.0, approved, #22631
 maven/mavencentral/com.google.guava/failureaccess/1.0.3, Apache-2.0, approved, CQ22654
 maven/mavencentral/com.google.guava/guava/33.5.0-jre, Apache-2.0 AND CC0-1.0 AND CC-PDDC, approved, #23378
 maven/mavencentral/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava, Apache-2.0, approved, CQ22657
 maven/mavencentral/com.google.j2objc/j2objc-annotations/3.1, Apache-2.0, approved, #23379
-maven/mavencentral/com.google.protobuf/protobuf-java/4.33.0, BSD-3-Clause, approved, clearlydefined
+maven/mavencentral/com.google.protobuf/protobuf-java/4.33.6, BSD-3-Clause, approved, #29831
+maven/mavencentral/com.google.protobuf/protobuf-java/4.36.2, BSD-3-Clause, approved, #32252
 maven/mavencentral/com.microsoft.azure/msal4j-persistence-extension/1.3.0, MIT, approved, #14411
 maven/mavencentral/com.microsoft.azure/msal4j/1.15.0, MIT, approved, clearlydefined
 maven/mavencentral/com.microsoft.azure/msal4j/1.23.1, MIT, approved, clearlydefined
-maven/mavencentral/com.networknt/json-schema-validator/2.0.0, Apache-2.0 AND Unicode-TOU, approved, #25988
-maven/mavencentral/com.nimbusds/nimbus-jose-jwt/10.9.1, Apache-2.0, approved, #29000
+maven/mavencentral/com.networknt/json-schema-validator/3.0.9, Apache-2.0 AND Unicode-3.0, approved, #26454
+maven/mavencentral/com.nimbusds/nimbus-jose-jwt/10.11.1, Apache-2.0, approved, #35017
 maven/mavencentral/com.puppycrawl.tools/checkstyle/12.3.0, LGPL-2.1-or-later, approved, #26456
-maven/mavencentral/com.squareup.okhttp3/okhttp-dnsoverhttps/5.3.2, Apache-2.0, approved, clearlydefined
-maven/mavencentral/com.squareup.okhttp3/okhttp-jvm/5.3.2, Apache-2.0, approved, clearlydefined
+maven/mavencentral/com.squareup.okhttp3/okhttp-dnsoverhttps/5.5.1, Apache-2.0, approved, #30480
+maven/mavencentral/com.squareup.okhttp3/okhttp-jvm/5.5.1, Apache-2.0, approved, #30477
 maven/mavencentral/com.squareup.okhttp3/okhttp/4.9.3, Apache-2.0 AND MPL-2.0, approved, #3225
-maven/mavencentral/com.squareup.okhttp3/okhttp/5.3.2, Apache-2.0, approved, clearlydefined
-maven/mavencentral/com.squareup.okio/okio-jvm/3.16.4, Apache-2.0, approved, clearlydefined
-maven/mavencentral/com.squareup.okio/okio/3.16.4, Apache-2.0, approved, clearlydefined
+maven/mavencentral/com.squareup.okhttp3/okhttp/5.5.1, Apache-2.0, approved, #30481
+maven/mavencentral/com.squareup.okio/okio-jvm/3.18.1, Apache-2.0, approved, #30479
+maven/mavencentral/com.squareup.okio/okio/3.18.1, Apache-2.0, approved, #30478
 maven/mavencentral/commons-beanutils/commons-beanutils/1.11.0, Apache-2.0, approved, #21555
 maven/mavencentral/commons-codec/commons-codec/1.11, Apache-2.0 AND BSD-3-Clause, approved, CQ15971
 maven/mavencentral/commons-codec/commons-codec/1.19.0, Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause), approved, #22613
@@ -108,7 +103,7 @@ maven/mavencentral/commons-io/commons-io/2.20.0, Apache-2.0, approved, #22562
 maven/mavencentral/dev.failsafe/failsafe-okhttp/3.3.2, Apache-2.0, approved, #15208
 maven/mavencentral/dev.failsafe/failsafe/3.3.2, Apache-2.0, approved, #9268
 maven/mavencentral/info.picocli/picocli/4.7.7, Apache-2.0, approved, #4365
-maven/mavencentral/io.nats/jnats/2.25.3, Apache-2.0, approved, #28998
+maven/mavencentral/io.nats/jnats/2.27.0, Apache-2.0, approved, #33686
 maven/mavencentral/io.netty/netty-buffer/4.1.131.Final, Apache-2.0, approved, CQ21842
 maven/mavencentral/io.netty/netty-buffer/4.1.132.Final, Apache-2.0, approved, CQ21842
 maven/mavencentral/io.netty/netty-buffer/4.1.135.Final, Apache-2.0, approved, CQ21842
@@ -162,8 +157,9 @@ maven/mavencentral/io.netty/netty-transport-native-unix-common/4.1.135.Final, Ap
 maven/mavencentral/io.netty/netty-transport/4.1.131.Final, Apache-2.0 AND BSD-3-Clause AND MIT, approved, CQ20926
 maven/mavencentral/io.netty/netty-transport/4.1.132.Final, Apache-2.0 AND BSD-3-Clause AND MIT, approved, CQ20926
 maven/mavencentral/io.netty/netty-transport/4.1.135.Final, Apache-2.0 AND BSD-3-Clause AND MIT, approved, CQ20926
-maven/mavencentral/io.opentelemetry/opentelemetry-api/1.32.0, Apache-2.0, approved, #11682
-maven/mavencentral/io.opentelemetry/opentelemetry-context/1.32.0, Apache-2.0, approved, #11683
+maven/mavencentral/io.opentelemetry/opentelemetry-api/1.68.0, Apache-2.0, approved, #33273
+maven/mavencentral/io.opentelemetry/opentelemetry-common/1.68.0, Apache-2.0, approved, #33274
+maven/mavencentral/io.opentelemetry/opentelemetry-context/1.68.0, Apache-2.0, approved, #33271
 maven/mavencentral/io.projectreactor.netty/reactor-netty-core/1.2.16, Apache-2.0, approved, #23393
 maven/mavencentral/io.projectreactor.netty/reactor-netty-core/1.2.18, Apache-2.0, approved, #23393
 maven/mavencentral/io.projectreactor.netty/reactor-netty-http/1.2.16, Apache-2.0, approved, #23394
@@ -172,14 +168,16 @@ maven/mavencentral/io.projectreactor/reactor-core/3.7.17, Apache-2.0, approved, 
 maven/mavencentral/io.projectreactor/reactor-core/3.7.18, Apache-2.0, approved, #17529
 maven/mavencentral/io.projectreactor/reactor-core/3.7.19, Apache-2.0, approved, #17529
 maven/mavencentral/io.setl/rdf-urdna/1.1, Apache-2.0, approved, clearlydefined
-maven/mavencentral/io.swagger.core.v3/swagger-annotations-jakarta/2.2.50, Apache-2.0, approved, #5947
+maven/mavencentral/io.swagger.core.v3/swagger-annotations-jakarta/2.2.56, Apache-2.0, approved, #5947
 maven/mavencentral/jakarta.annotation/jakarta.annotation-api/3.0.0, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.ca
-maven/mavencentral/jakarta.json/jakarta.json-api/2.1.3, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.jsonp
+maven/mavencentral/jakarta.json/jakarta.json-api/2.1.3, EPL-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0, approved, #7907
 maven/mavencentral/jakarta.servlet/jakarta.servlet-api/6.1.0, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.servlet
 maven/mavencentral/jakarta.ws.rs/jakarta.ws.rs-api/4.0.0, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.rest
 maven/mavencentral/junit/junit/4.13.2, EPL-2.0, approved, CQ23636
 maven/mavencentral/net.bytebuddy/byte-buddy-agent/1.17.7, Apache-2.0, approved, #19238
+maven/mavencentral/net.bytebuddy/byte-buddy-agent/1.18.17, Apache-2.0, approved, #24657
 maven/mavencentral/net.bytebuddy/byte-buddy/1.17.7, Apache-2.0 AND BSD-3-Clause, approved, #19239
+maven/mavencentral/net.bytebuddy/byte-buddy/1.18.17, Apache-2.0 AND BSD-3-Clause, approved, #24658
 maven/mavencentral/net.bytebuddy/byte-buddy/1.18.3, Apache-2.0 AND BSD-3-Clause, approved, #24658
 maven/mavencentral/net.java.dev.jna/jna-platform/5.13.0, Apache-2.0 OR LGPL-2.1-or-later, approved, #6707
 maven/mavencentral/net.java.dev.jna/jna-platform/5.17.0, Apache-2.0 OR LGPL-2.1-or-later, approved, #20116
@@ -205,73 +203,80 @@ maven/mavencentral/org.apache.xbean/xbean-reflect/3.7, Apache-2.0, approved, cle
 maven/mavencentral/org.apiguardian/apiguardian-api/1.1.2, Apache-2.0, approved, #17641
 maven/mavencentral/org.assertj/assertj-core/3.27.7, Apache-2.0, approved, #17980
 maven/mavencentral/org.awaitility/awaitility/4.2.2, Apache-2.0, approved, #14178
-maven/mavencentral/org.bouncycastle/bcpkix-jdk18on/1.84, MIT, approved, #27142
-maven/mavencentral/org.bouncycastle/bcprov-jdk18on/1.84, MIT AND CC0-1.0, approved, #27143
-maven/mavencentral/org.bouncycastle/bcprov-lts8on/2.73.10, MIT, approved, #19041
-maven/mavencentral/org.bouncycastle/bcutil-jdk18on/1.84, MIT, approved, #27144
+maven/mavencentral/org.bouncycastle/bcpkix-jdk18on/1.87, MIT, approved, #33207
+maven/mavencentral/org.bouncycastle/bcprov-jdk18on/1.87, MIT AND CC0-1.0, approved, #33208
+maven/mavencentral/org.bouncycastle/bcprov-lts8on/2.73.13, MIT, approved, #19041
+maven/mavencentral/org.bouncycastle/bcutil-jdk18on/1.87, MIT, approved, #33209
 maven/mavencentral/org.checkerframework/checker-qual/3.52.1, MIT, approved, #26057
+maven/mavencentral/org.checkerframework/checker-qual/3.55.1, MIT, approved, #29939
 maven/mavencentral/org.codehaus.plexus/plexus-classworlds/2.6.0, Apache-2.0 AND Plexus, approved, CQ22821
 maven/mavencentral/org.codehaus.plexus/plexus-component-annotations/2.1.0, Apache-2.0, approved, #809
 maven/mavencentral/org.codehaus.plexus/plexus-container-default/2.1.0, Apache-2.0, approved, clearlydefined
 maven/mavencentral/org.codehaus.plexus/plexus-utils/3.1.1, , approved, CQ16492
 maven/mavencentral/org.codehaus.plexus/plexus-utils/3.3.0, , approved, CQ21066
-maven/mavencentral/org.eclipse.edc/asset-index-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/asset-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/autodoc-processor/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/boot/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/connector-participant-context-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/contract-definition-store-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/contract-negotiation-store-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/contract-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/control-plane-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/core-lib/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/core-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/data-plane-instance-store-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/data-plane-selector-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/data-plane-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/dataspace-protocol-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/decentralized-claims-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/jsonld-lib/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/junit-base/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/junit/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/participant-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/policy-definition-store-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/policy-engine-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/policy-model/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/policy-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/runtime-metamodel/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/sql-bootstrapper/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/sql-lease-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/sql-lease/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/sql-lib/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/sql-test-fixtures/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/transaction-datasource-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/transfer-process-store-sql/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/transfer-spi/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.edc/util-lib/0.19.0-SNAPSHOT, Apache-2.0, approved, technology.edc
-maven/mavencentral/org.eclipse.parsson/parsson/1.1.7, EPL-2.0, approved, ee4j.parsson
-maven/mavencentral/org.glassfish/jakarta.json/2.0.1, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.jsonp
+maven/mavencentral/org.eclipse.edc/asset-index-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/asset-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/autodoc-processor/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/boot/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/contract-definition-store-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/contract-negotiation-store-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/contract-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/control-plane-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/core-lib/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/core-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/data-plane-instance-store-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/data-plane-selector-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/decentralized-claims-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/junit-base/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/junit/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/policy-definition-store-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/policy-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/runtime-metamodel/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/runtime-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/sql-lease-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/sql-lease/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/sql-lib/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/sql-test-fixtures/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/transaction-datasource-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/transfer-process-store-sql/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/transfer-spi/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.edc/util-lib/1.1.0-SNAPSHOT, Apache-2.0, approved, technology.edc
+maven/mavencentral/org.eclipse.parsson/parsson/1.1.9, EPL-2.0, approved, ee4j.parsson
+maven/mavencentral/org.flywaydb/flyway-core/13.14.0, Apache-2.0, approved, #35015
+maven/mavencentral/org.flywaydb/flyway-database-cockroachdb/13.14.0, Apache-2.0, approved, #35019
+maven/mavencentral/org.flywaydb/flyway-database-postgresql/13.14.0, Apache-2.0, approved, #35016
+maven/mavencentral/org.glassfish/jakarta.json/2.0.1, EPL-2.0 OR (GPL-2.0-only WITH Classpath-exception-2.0), approved, #15267
 maven/mavencentral/org.hamcrest/hamcrest-core/1.3, BSD-2-Clause, approved, CQ11429
 maven/mavencentral/org.hamcrest/hamcrest/2.1, BSD-3-Clause, approved, clearlydefined
 maven/mavencentral/org.javassist/javassist/3.28.0-GA, Apache-2.0 OR LGPL-2.1-or-later OR MPL-1.1, approved, #327
-maven/mavencentral/org.jetbrains.kotlin/kotlin-stdlib/2.2.20, Apache-2.0, approved, #22410
+maven/mavencentral/org.jetbrains.kotlin/kotlin-stdlib/2.1.21, Apache-2.0, approved, #17634
 maven/mavencentral/org.jetbrains.kotlin/kotlin-stdlib/2.2.21, Apache-2.0, approved, #22410
 maven/mavencentral/org.jetbrains/annotations/13.0, Apache-2.0, approved, clearlydefined
 maven/mavencentral/org.jetbrains/annotations/17.0.0, Apache-2.0, approved, #19678
 maven/mavencentral/org.jetbrains/annotations/26.1.0, Apache-2.0, approved, #26477
 maven/mavencentral/org.jspecify/jspecify/1.0.0, Apache-2.0, approved, #21897
 maven/mavencentral/org.junit.jupiter/junit-jupiter-api/6.0.3, EPL-2.0, approved, #22892
+maven/mavencentral/org.junit.jupiter/junit-jupiter-api/6.1.3, EPL-2.0, approved, #28330
 maven/mavencentral/org.junit.jupiter/junit-jupiter-engine/6.0.3, EPL-2.0, approved, #23932
+maven/mavencentral/org.junit.jupiter/junit-jupiter-engine/6.1.3, EPL-2.0, approved, #28334
 maven/mavencentral/org.junit.jupiter/junit-jupiter-params/6.0.3, EPL-2.0, approved, #23934
+maven/mavencentral/org.junit.jupiter/junit-jupiter-params/6.1.3, EPL-2.0, approved, #28329
 maven/mavencentral/org.junit.platform/junit-platform-commons/6.0.3, EPL-2.0, approved, #22893
+maven/mavencentral/org.junit.platform/junit-platform-commons/6.1.3, EPL-2.0, approved, #28333
 maven/mavencentral/org.junit.platform/junit-platform-engine/6.0.3, EPL-2.0, approved, #23933
+maven/mavencentral/org.junit.platform/junit-platform-engine/6.1.3, EPL-2.0, approved, #28327
 maven/mavencentral/org.junit.platform/junit-platform-launcher/6.0.3, EPL-2.0, approved, #23935
+maven/mavencentral/org.junit.platform/junit-platform-launcher/6.1.3, EPL-2.0, approved, #28331
 maven/mavencentral/org.junit/junit-bom/6.0.3, EPL-2.0, approved, #26480
+maven/mavencentral/org.junit/junit-bom/6.1.3, EPL-2.0, approved, #28991
 maven/mavencentral/org.mockito/mockito-core/5.2.0, MIT AND (Apache-2.0 AND MIT) AND Apache-2.0, approved, #7401
 maven/mavencentral/org.mockito/mockito-core/5.23.0, MIT AND (Apache-2.0 AND MIT) AND Apache-2.0, approved, #26529
+maven/mavencentral/org.mockito/mockito-core/5.24.0, (Apache-2.0 AND MIT), approved, #31422
+maven/mavencentral/org.mockito/mockito-core/5.25.0, (Apache-2.0 AND MIT), approved, #34324
 maven/mavencentral/org.objenesis/objenesis/3.3, Apache-2.0, approved, #19727
 maven/mavencentral/org.opentest4j/opentest4j/1.3.0, Apache-2.0, approved, #9713
 maven/mavencentral/org.postgresql/postgresql/42.7.11, BSD-2-Clause AND Apache-2.0, approved, #11681
+maven/mavencentral/org.postgresql/postgresql/42.7.15, BSD-2-Clause AND Apache-2.0, approved, #11681
 maven/mavencentral/org.reactivestreams/reactive-streams/1.0.4, CC0-1.0, approved, CQ16332
 maven/mavencentral/org.reflections/reflections/0.10.2, Apache-2.0 AND WTFPL, approved, clearlydefined
 maven/mavencentral/org.rnorth.duct-tape/duct-tape/1.0.8, MIT, approved, clearlydefined
@@ -279,8 +284,9 @@ maven/mavencentral/org.slf4j/slf4j-api/1.7.25, MIT, approved, CQ13368
 maven/mavencentral/org.slf4j/slf4j-api/1.7.30, MIT, approved, CQ13368
 maven/mavencentral/org.slf4j/slf4j-api/1.7.36, MIT, approved, CQ13368
 maven/mavencentral/org.slf4j/slf4j-api/1.7.7, MIT, approved, CQ9827
-maven/mavencentral/org.slf4j/slf4j-api/2.0.17, MIT, approved, #5915
+maven/mavencentral/org.slf4j/slf4j-api/2.0.20, MIT, approved, #5915
 maven/mavencentral/org.slf4j/slf4j-simple/2.0.17, MIT, approved, #10372
+maven/mavencentral/org.snakeyaml/snakeyaml-engine/3.0.1, Apache-2.0, approved, clearlydefined
 maven/mavencentral/org.testcontainers/junit-jupiter/1.21.4, MIT, approved, clearlydefined
 maven/mavencentral/org.testcontainers/testcontainers-database-commons/2.0.5, Apache-2.0, approved, #25271
 maven/mavencentral/org.testcontainers/testcontainers-jdbc/2.0.5, Apache-2.0, approved, #25272
@@ -289,4 +295,12 @@ maven/mavencentral/org.testcontainers/testcontainers-postgresql/2.0.5, MIT, appr
 maven/mavencentral/org.testcontainers/testcontainers/1.21.4, MIT, approved, #20874
 maven/mavencentral/org.testcontainers/testcontainers/2.0.5, MIT, approved, #25274
 maven/mavencentral/org.xmlresolver/xmlresolver/5.3.3, Apache-2.0, approved, clearlydefined
-maven/mavencentral/org.yaml/snakeyaml/2.5, Apache-2.0, approved, #23100
+maven/mavencentral/tools.jackson.core/jackson-core/3.3.1, BSD-2-Clause AND MIT AND BSL-1.0 AND Apache-2.0, approved, #33005
+maven/mavencentral/tools.jackson.core/jackson-databind/3.1.8, Apache-2.0, approved, #26439
+maven/mavencentral/tools.jackson.core/jackson-databind/3.3.0, Apache-2.0, approved, #33002
+maven/mavencentral/tools.jackson.core/jackson-databind/3.3.1, Apache-2.0, approved, #33002
+maven/mavencentral/tools.jackson.dataformat/jackson-dataformat-yaml/3.1.8, Apache-2.0, approved, #26517
+maven/mavencentral/tools.jackson.dataformat/jackson-dataformat-yaml/3.3.1, Apache-2.0, approved, #33006
+maven/mavencentral/tools.jackson.datatype/jackson-datatype-jakarta-jsonp/3.3.0, Apache-2.0, approved, #33231
+maven/mavencentral/tools.jackson.datatype/jackson-datatype-jakarta-jsonp/3.3.1, Apache-2.0, approved, #33231
+maven/mavencentral/tools.jackson/jackson-bom/3.3.1, Apache-2.0, approved, #33230
